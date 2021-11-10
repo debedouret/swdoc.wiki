@@ -6,3 +6,6 @@ Welcome to the swdoc wiki!
 | bla1 | bla2 | bla 3|
 
 ![people working at an office](https://github.com/debedouret/swdoc/blob/main/work-5382501_1920.jpg)
+
+Contact us at [sample@xmail.com](mailto:sample@xmail.com)
+
