@@ -1,8 +1,8 @@
 Welcome to the swdoc wiki!
 
 # Contents
-1. [Title](#Title-Page)
-2. [Subtitle](##subtitle-page)
+1. [Title](#title)
+2. [Subtitle](#subtitle-page)
 
 | col1 | col2 | col3 |
 --- | --- | ---
