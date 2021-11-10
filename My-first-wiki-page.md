@@ -1,5 +1,9 @@
 Welcome to the swdoc wiki!
 
+# Contents
+1. [Title](#Title)
+2. [Subtitle](##Subtitle)
+
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
